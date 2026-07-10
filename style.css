@@ -232,3 +232,23 @@ color: white;
     color: #cbd5e1;
 }
 
+h1{
+    animation: effect 2s infinite;
+}
+
+@keyframes effect{
+    50%{
+        transform: scale(1.1);
+        text-shadow: 0 0 10px #00ffff;
+    }
+}
+
+
+
+
+a:hover{
+    transform: rotate(10deg) scale(1.1);
+    box-shadow: 0 0 10px #00ffff,
+                0 0 20px #00ffff,
+                0 0 40px #00ffff;
+}
