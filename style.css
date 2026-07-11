@@ -156,7 +156,9 @@ color: white;
     padding: 60px;
     border-radius: 20px;
     margin-block: 50px;
+    box-shadow:0 10px 10px rgba(34, 34, 34, 0.2);
 }
+
 .Secure-parent-box{
     display: grid;
     grid-template-columns: repeat(3 , 1fr);
